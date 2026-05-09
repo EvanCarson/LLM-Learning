@@ -1,0 +1,50 @@
+# macOS
+.DS_Store
+
+# Trained models / weights
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.ckpt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch / training artifacts
+runs/
+wandb/
+lightning_logs/
+mlruns/
+
+# Datasets (often too large to track)
+data/
+datasets/
+*.parquet
+*.arrow
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env / secrets
+.env
+.env.*
+!.env.example
